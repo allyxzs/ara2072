@@ -1,0 +1,29 @@
+{
+  "lang": "en",
+  "sessions": [
+    {
+      "grip_n": 18,
+      "feedback_ms": 180,
+      "success_rate": 0.62,
+      "fatigue": 6
+    },
+    {
+      "grip_n": 22,
+      "feedback_ms": 150,
+      "success_rate": 0.71,
+      "fatigue": 5
+    },
+    {
+      "grip_n": 26,
+      "feedback_ms": 120,
+      "success_rate": 0.79,
+      "fatigue": 4
+    },
+    {
+      "grip_n": 29,
+      "feedback_ms": 95,
+      "success_rate": 0.86,
+      "fatigue": 3
+    }
+  ]
+}
